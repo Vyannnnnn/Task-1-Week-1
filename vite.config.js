@@ -6,8 +6,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, "index.html"),
-        addProjects: resolve(__dirname, "addProjects.html"),
-        detailProject: resolve(__dirname, "detailProject.html"),
+        tesGsap: resolve(__dirname, "tes-gsap.html"),
       },
     },
   },

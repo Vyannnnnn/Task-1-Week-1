@@ -12,6 +12,7 @@
     />
   </head>
   <body>
+    <h1>ajdakjdaj</h1>
     <!-- Scroll progress bar -->
     <div id="scrollProgress"></div>
 
@@ -41,7 +42,10 @@
         <div class="collapse navbar-collapse justify-content-end" id="navMenu">
           <ul class="navbar-nav align-items-center gap-1 mt-2 mt-md-0">
             <li class="nav-item">
-              <a class="nav-link" href="#resume">Resume</a>
+              <a class="nav-link" href="#skills">My Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
             </li>
             <li class="nav-item d-none d-md-flex align-items-center">
               <span class="nav-sep">|</span>
@@ -94,9 +98,12 @@
                 software development.
               </p>
               <div class="d-flex flex-wrap gap-3">
-                <a href="#resume" class="btn-circle btn-yellow">Resume</a>
+                <a href="#skills" class="btn-circle btn-teal">My Skills</a>
+                <a href="#experience" class="btn-circle btn-yellow"
+                  >Experience</a
+                >
                 <a href="#projects" class="btn-circle btn-red">Projects</a>
-                <a href="#contact" class="btn-circle btn-teal">Contact</a>
+                <a href="#contact" class="btn-circle btn-grey">Contact</a>
               </div>
             </div>
           </div>
@@ -106,13 +113,38 @@
 
     <div class="section-divider"></div>
 
-    <!-- Resume -->
-    <section id="resume" class="py-5">
+    <!-- Skills -->
+     <div class="gallery">
+	<ul class="cards">
+		<li style="background-image: url(https://assets.codepen.io/16327/portrait-number-01.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-02.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-03.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-04.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-05.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-06.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-07.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-01.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-02.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-03.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-04.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-05.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-06.png)"></li>
+    <li style="background-image: url(https://assets.codepen.io/16327/portrait-number-07.png)"></li>		
+	</ul>
+	<div class="actions">
+		<button class="prev">Prev</button>
+		<button class="next">Next</button>
+	</div>
+</div>
+<div class="drag-proxy"></div>
+
+    <!-- Experience -->
+    <section id="experience" class="py-5">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-8">
             <div class="reveal">
-              <h2 class="section-title mb-3">Resume</h2>
+              <h2 class="section-title mb-3">Experience</h2>
               <p class="mb-4">
                 A beginner Software Engineer with 1 year of experience in
                 providing digital solutions to client problems, both students
@@ -120,61 +152,79 @@
               </p>
             </div>
 
-            <div class="resume-item py-4 reveal">
-              <span class="tag tag-yellow d-inline-block mb-2"
-                >2025 – Present</span
-              >
-              <h5 class="mb-1">Freelance Web Developer — Self Employed</h5>
-              <p class="text-muted mb-0">
-                Design and develop responsive, user-focused websites for a range
-                of clients, from concept to deployment. Lead project workflows,
-                collaborate directly with clients to define requirements, and
-                deliver clean, maintainable code for both daily updates and
-                long-term projects.
-              </p>
+            <div class="experience-timeline">
+              <div class="timeline-progress" id="timelineProgress"></div>
+              <div class="timeline-container" id="timelineContainer">
+                <div class="timeline-track">
+                  <div class="resume-item reveal">
+                    <span class="tag tag-yellow d-inline-block mb-2"
+                      >2025 – Present</span
+                    >
+                    <h5>Freelance Web Developer</h5>
+                    <p class="text-muted mb-0">
+                      Design and develop responsive, user-focused websites for a
+                      range of clients. Lead project workflows and deliver
+                      clean, maintainable code from concept to deployment.
+                    </p>
+                  </div>
+
+                  <div class="resume-item reveal">
+                    <span class="tag tag-red d-inline-block mb-2"
+                      >2023 – 2024</span
+                    >
+                    <h5>Web Development Intern</h5>
+                    <p class="text-muted mb-0">
+                      Developed and maintained responsive websites at Infinite
+                      Learning Batam. Collaborated with senior developers on
+                      features, bug fixes, and best practices.
+                    </p>
+                  </div>
+
+                  <div class="resume-item reveal">
+                    <span class="tag tag-teal d-inline-block mb-2"
+                      >2025 – Present</span
+                    >
+                    <h5>TikTok Content Creator</h5>
+                    <p class="text-muted mb-0">
+                      Create short-form web development content with practical
+                      coding tips, tutorials, and industry insights. Engage
+                      audiences through simplified technical concepts.
+                    </p>
+                  </div>
+
+                  <div class="resume-item reveal">
+                    <span class="tag tag-grey d-inline-block mb-2"
+                      >2025 – Present</span
+                    >
+                    <h5>Digital Product Seller</h5>
+                    <p class="text-muted mb-0">
+                      Create and sell digital products including templates,
+                      tools, and learning resources. Manage product development,
+                      marketing, and customer feedback optimization.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
 
-            <div class="resume-item py-4 reveal">
-              <span class="tag tag-red d-inline-block mb-2">2023 – 2024</span>
-              <h5 class="mb-1">
-                Web Development Intern — Infinite Learning Batam
-              </h5>
-              <p class="text-muted mb-0">
-                Assist in developing and maintaining responsive websites,
-                supporting senior developers in implementing features and fixing
-                bugs. Collaborate with the team to learn best practices, write
-                clean code, and contribute to ongoing projects across daily
-                tasks and development cycles.
-              </p>
-            </div>
+            <script>
+              // Timeline scroll progress
+              const timelineContainer =
+                document.getElementById("timelineContainer");
+              const timelineProgress =
+                document.getElementById("timelineProgress");
 
-            <div class="resume-item py-4 reveal">
-              <span class="tag tag-teal d-inline-block mb-2"
-                >2025 – Present</span
-              >
-              <h5 class="mb-1">TikTok Content Creator — Self Employed</h5>
-              <p class="text-muted mb-0">
-                Create and publish short-form content focused on web
-                development, sharing practical coding tips, tutorials, and
-                industry insights. Develop content strategies to grow audience
-                engagement, simplify complex programming concepts, and stay
-                aligned with current technology trends.
-              </p>
-            </div>
-
-            <div class="resume-item py-4 reveal">
-              <span class="tag tag-yellow d-inline-block mb-2"
-                >2025 – Present</span
-              >
-              <h5 class="mb-1">Digital Product Seller — Self Employed</h5>
-              <p class="text-muted mb-0">
-                Create and sell digital products such as templates, tools, and
-                learning resources for web development. Manage product
-                development, marketing, and distribution while optimizing sales
-                funnels and improving user experience based on customer
-                feedback.
-              </p>
-            </div>
+              if (timelineContainer && timelineProgress) {
+                timelineContainer.addEventListener("scroll", () => {
+                  const scrollWidth =
+                    timelineContainer.scrollWidth -
+                    timelineContainer.clientWidth;
+                  const scrolled =
+                    (timelineContainer.scrollLeft / scrollWidth) * 100;
+                  timelineProgress.style.width = scrolled + "%";
+                });
+              }
+            </script>
           </div>
         </div>
       </div>
@@ -186,18 +236,14 @@
     <section id="projects" class="py-5">
       <div class="container">
         <div class="row justify-content-center">
-          <div class="col-lg-9">
+          <div class="col-lg-8">
             <div class="reveal">
               <h2 class="section-title mb-3">Projects</h2>
-              <div class="d-flex justify-content-between mb-4">
-                <p>
-                  A collection of freelance projects and digital products I've
-                  brought to life.
-                </p>
-                <a href="addProjects.html" class="add-link text-decoration-none p-0"
-                  ><i class="bi bi-plus-lg me-1 p-0"></i>Add Project</a
-                >
-              </div>
+
+              <p>
+                A collection of freelance projects and digital products I've
+                brought to life.
+              </p>
             </div>
 
             <div class="row g-3">
@@ -205,7 +251,31 @@
                 <div class="card project-card h-100 border p-4">
                   <div class="card-thumb">
                     <img
-                      src="assets/img/pr1.jpg"
+                      src="assets/img/alat-berat.png"
+                      alt="Solving Coding Problem"
+                      loading="lazy"
+                    />
+                    <div class="card-thumb-overlay"></div>
+                  </div>
+
+                  <div class="card-body-inner">
+                    <span class="tag tag-teal d-inline-block mb-2"
+                      >Freelance</span
+                    >
+                    <h5>Heavy equipment website</h5>
+                    <p class="text-muted mb-2">
+                      Troubleshot and optimized the heavy equipment e-commerce
+                      platform for better performance and reliability.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6 reveal">
+                <div class="card project-card h-100 border p-4">
+                  <div class="card-thumb">
+                    <img
+                      src="assets/img/clipper.png"
                       alt="Website Clipper"
                       loading="lazy"
                     />
@@ -214,7 +284,7 @@
 
                   <div class="card-body-inner">
                     <span class="tag tag-yellow d-inline-block mb-2"
-                      >Publishing</span
+                      >Freelance</span
                     >
                     <h5>Website Clipper</h5>
                     <p class="text-muted mb-2">
@@ -229,30 +299,7 @@
                 <div class="card project-card h-100 border p-4">
                   <div class="card-thumb">
                     <img
-                      src="assets/img/pr2.jpg"
-                      alt="Solving Coding Problem"
-                      loading="lazy"
-                    />
-                    <div class="card-thumb-overlay"></div>
-                  </div>
-
-                  <div class="card-body-inner">
-                    <span class="tag tag-red d-inline-block mb-2">Project</span>
-                    <h5>Solving Coding Problem</h5>
-                    <p class="text-muted mb-2">
-                      Troubleshoot and resolve technical issues on the client's
-                      web-based sales platform for heavy equipment and spare
-                      parts.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6 reveal">
-                <div class="card project-card h-100 border p-4">
-                  <div class="card-thumb">
-                    <img
-                      src="assets/img/pr3.jpg"
+                      src="assets/img/portfolio.png"
                       alt="Website Templates"
                       loading="lazy"
                     />
@@ -260,7 +307,7 @@
                   </div>
 
                   <div class="card-body-inner">
-                    <span class="tag tag-teal d-inline-block mb-2"
+                    <span class="tag tag-red d-inline-block mb-2"
                       >Digital Product</span
                     >
                     <h5>Website Templates</h5>
@@ -276,7 +323,7 @@
                 <div class="card project-card h-100 border p-4">
                   <div class="card-thumb">
                     <img
-                      src="assets/img/pr4.jpg"
+                      src="assets/img/sport.png"
                       alt="AI Prompt Templates"
                       loading="lazy"
                     />
@@ -284,13 +331,139 @@
                   </div>
 
                   <div class="card-body-inner">
-                    <span class="tag tag-yellow d-inline-block mb-2"
-                      >Digital Product</span
+                    <span class="tag tag-grey d-inline-block mb-2"
+                      >Freelance</span
                     >
-                    <h5>AI Prompt Templates</h5>
+                    <h5>Sports equipment dashboard</h5>
                     <p class="text-muted mb-2">
-                      Create and sell AI prompt templates designed to generate
-                      short-form video clips from YouTube content.
+                      Built a responsive e-commerce platform for sports
+                      equipment sales with inventory management and streamlined
+                      checkout experience.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6 reveal">
+                <div class="card project-card h-100 border p-4">
+                  <div class="card-thumb">
+                    <img
+                      src="assets/img/rent.png"
+                      alt="Car Rent Website"
+                      loading="lazy"
+                    />
+                    <div class="card-thumb-overlay"></div>
+                  </div>
+
+                  <div class="card-body-inner">
+                    <span class="tag tag-teal d-inline-block mb-2"
+                      >Freelance</span
+                    >
+                    <h5>Car rent website</h5>
+                    <p class="text-muted mb-2">
+                      Built a responsive e-commerce platform for car rental
+                      services with inventory management and streamlined
+                      checkout experience.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6 reveal">
+                <div class="card project-card h-100 border p-4">
+                  <div class="card-thumb">
+                    <img
+                      src="assets/img/mov.png"
+                      alt="Movie List Website"
+                      loading="lazy"
+                    />
+                    <div class="card-thumb-overlay"></div>
+                  </div>
+
+                  <div class="card-body-inner">
+                    <span class="tag tag-yellow d-inline-block mb-2"
+                      >Freelance</span
+                    >
+                    <h5>Movie list website</h5>
+                    <p class="text-muted mb-2">
+                      Built a responsive e-commerce platform for movie listings
+                      with inventory management and streamlined checkout
+                      experience.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6 reveal">
+                <div class="card project-card h-100 border p-4">
+                  <div class="card-thumb">
+                    <img
+                      src="assets/img/game.png"
+                      alt="Game Website"
+                      loading="lazy"
+                    />
+                    <div class="card-thumb-overlay"></div>
+                  </div>
+
+                  <div class="card-body-inner">
+                    <span class="tag tag-red d-inline-block mb-2"
+                      >Freelance</span
+                    >
+                    <h5>Education game website</h5>
+                    <p class="text-muted mb-2">
+                      Developed an interactive educational game combining
+                      engaging gameplay mechanics with learning content to boost
+                      student engagement.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6 reveal">
+                <div class="card project-card h-100 border p-4">
+                  <div class="card-thumb">
+                    <img
+                      src="assets/img/key.png"
+                      alt="Dental Care Website"
+                      loading="lazy"
+                    />
+                    <div class="card-thumb-overlay"></div>
+                  </div>
+
+                  <div class="card-body-inner">
+                    <span class="tag tag-grey d-inline-block mb-2"
+                      >Freelance</span
+                    >
+                    <h5>Dental Care Website</h5>
+                    <p class="text-muted mb-2">
+                      Built a professional dental clinic website featuring
+                      appointment booking, service listings, and patient
+                      information management.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6 reveal">
+                <div class="card project-card h-100 border p-4">
+                  <div class="card-thumb">
+                    <img
+                      src="assets/img/key.png"
+                      alt="Cashier Website"
+                      loading="lazy"
+                    />
+                    <div class="card-thumb-overlay"></div>
+                  </div>
+
+                  <div class="card-body-inner">
+                    <span class="tag tag-teal d-inline-block mb-2"
+                      >Freelance</span
+                    >
+                    <h5>Cashier Website</h5>
+                    <p class="text-muted mb-2">
+                      Built a user-friendly cashier system for restaurants and
+                      retail stores, with inventory tracking and sales reporting
+                      capabilities.
                     </p>
                   </div>
                 </div>
@@ -334,9 +507,9 @@
                 placeholder="Your Message"
               ></textarea>
               <div>
-                <button class="btn-send" id="sendBtn" onclick="handleSubmit()">
-                  Send Message
-                </button>
+                <button class="btn-send" id="sendBtn">
+                    Send Message
+                  </button>
               </div>
             </div>
           </div>
@@ -401,5 +574,60 @@
     </button>
 
     <script type="module" src="assets/scripts/main.js"></script>
+
+    <script>
+      // Floating bubbles interactivity
+      document.addEventListener("DOMContentLoaded", () => {
+        const bubbles = document.querySelectorAll(".skill-bubble");
+        const container = document.getElementById("bubbleContainer");
+
+        if (!container) return;
+
+        // Add floating animation variation
+        bubbles.forEach((bubble, index) => {
+          const floatDelay = Math.random() * 1000;
+          const floatDuration = 3000 + Math.random() * 1000;
+
+          bubble.style.setProperty("--float-delay", floatDelay + "ms");
+          bubble.style.setProperty("--float-duration", floatDuration + "ms");
+        });
+
+        // Bubble click handler - reset animation
+        bubbles.forEach((bubble) => {
+          bubble.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const skill = bubble.getAttribute("data-skill");
+            const level = bubble.getAttribute("data-level");
+
+            // Bounce animation on click
+            bubble.style.animation = "none";
+            setTimeout(() => {
+              bubble.style.animation = "";
+            }, 10);
+          });
+        });
+
+        // Parallax effect on mouse move
+        document.addEventListener("mousemove", (e) => {
+          const bubbles = document.querySelectorAll(".skill-bubble");
+          bubbles.forEach((bubble) => {
+            const rect = bubble.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            const distance = Math.sqrt(x * x + y * y);
+
+            if (distance < 150) {
+              const angle = Math.atan2(y, x);
+              const push = (20 * (150 - distance)) / 150;
+              const pushX = Math.cos(angle) * push;
+              const pushY = Math.sin(angle) * push;
+
+              bubble.style.setProperty("--mouse-push-x", -pushX + "px");
+              bubble.style.setProperty("--mouse-push-y", -pushY + "px");
+            }
+          });
+        });
+      });
+    </script>
   </body>
 </html>
